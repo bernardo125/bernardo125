@@ -3,6 +3,8 @@
 
 I'm Bernardo Santos, Informatics Engineering student from <img src="https://cdn-icons-png.flaticon.com/512/330/330461.png" width="16" align="center" alt="Portugal"/> <b>Portugal</b>, currently studying at <b>University of Aveiro</b>.
 
+---
+
 ### Things I code with
 
 **Backend & Systems**
@@ -25,6 +27,8 @@ I'm Bernardo Santos, Informatics Engineering student from <img src="https://cdn-
 
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
+---
+
 ### Featured projects
 #### 🌊 [MIRC — Flood Early-Warning System](https://github.com/1Mii/IES-Project)
 *Full-stack platform that predicts and visualizes flood risk to help protect vulnerable populations.*
@@ -32,6 +36,8 @@ I'm Bernardo Santos, Informatics Engineering student from <img src="https://cdn-
 *Probabilistic engine that flags fraudulent passports through a multi-layered detection pipeline.*
 #### ⚙️ [Multithreaded Web Server](https://github.com/brunovieira88/WebServerSO)
 *High-performance HTTP server built from scratch in C.*
+
+---
 
 ### Where to find me
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
