@@ -37,7 +37,7 @@
 
 <br />
 
-<h3 align="center">Things I code with</h3>
+<h3>Things I code with</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
