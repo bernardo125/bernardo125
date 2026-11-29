@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  Informatics Engineering student at the <b>University of Aveiro</b> 🇵🇹<br />
-  I build backend systems, network tools and data-heavy platforms.
+  I'm Bernardo Santos, Informatics Engineering student from <img src="https://cdn-icons-png.flaticon.com/512/330/330461.png" width="16" align="center" alt="Portugal"/> <b>Portugal</b>, currently studying at <b>University of Aveiro</b>.
 </p>
 
 <p align="center">
