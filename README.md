@@ -37,6 +37,8 @@
 
 <br />
 
+<h3 align="center">Things I code with</h3>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-000000?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
