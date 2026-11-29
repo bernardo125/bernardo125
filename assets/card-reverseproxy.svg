@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 130" width="490" height="130">
+<rect width="490" height="130" rx="12" fill="#000"/>
+<rect x="1" y="1" width="488" height="128" rx="11" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+<rect x="1" y="1" width="488" height="128" rx="11" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="40 1000"><animate attributeName="stroke-dashoffset" from="0" to="-1040" dur="5s" repeatCount="indefinite"/></rect>
+<text x="26" y="52" font-family="'JetBrains Mono','SF Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#fff">ReverseProxyRS</text>
+<text x="26" y="78" font-family="'JetBrains Mono','SF Mono',Consolas,monospace" font-size="13" fill="#aaa">Reverse proxy for Docker services</text>
+<text x="26" y="102" font-family="'JetBrains Mono','SF Mono',Consolas,monospace" font-size="12" fill="#666">Routes traffic across internal services</text></svg>
