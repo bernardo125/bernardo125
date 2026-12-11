@@ -44,12 +44,10 @@
 </a>
 
 <p>
+  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged%20PRs&labelColor=000000&color=1a1a1a" alt="merged pull requests" /></a>
+  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125&style=for-the-badge&logo=github&logoColor=white&label=total%20PRs&labelColor=000000&color=1a1a1a" alt="total pull requests" /></a>
   <a href="https://github.com/rokartur/vsrustium/stargazers"><img src="https://img.shields.io/github/stars/rokartur/vsrustium?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="vsrustium stars" /></a>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/badge/my%20pull%20requests-view-000000?style=for-the-badge&logo=git&logoColor=white&labelColor=000000&color=1a1a1a" alt="my pull requests" /></a>
 </p>
-
-- ✅ **Merged** · [fix(editor): resolve monospace to an installed font on Linux](https://github.com/rokartur/vsrustium/pull/274)
-- 🔄 **In review** · [feat(scm): show the commit hover in the Source Control Graph](https://github.com/rokartur/vsrustium/pull/278)
 
 <br />
 
