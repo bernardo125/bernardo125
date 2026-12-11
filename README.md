@@ -37,16 +37,16 @@
 
 <br />
 
-<h3>Open source</h3>
-
-<a href="https://github.com/rokartur/vsrustium">
-  <img src="assets/contrib-vsrustium.svg" alt="vsrustium — open source contributor" width="100%" />
-</a>
+<h3>Open Source Contributions</h3>
 
 <p>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged%20PRs&labelColor=000000&color=1a1a1a" alt="merged pull requests" /></a>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125&style=for-the-badge&logo=github&logoColor=white&label=total%20PRs&labelColor=000000&color=1a1a1a" alt="total pull requests" /></a>
-  <a href="https://github.com/rokartur/vsrustium/stargazers"><img src="https://img.shields.io/github/stars/rokartur/vsrustium?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="vsrustium stars" /></a>
+  <a href="https://github.com/rokartur/vsrustium"><img src="assets/contrib-vsrustium.svg" width="49%" alt="vsrustium — open source contributor" /></a>
+</p>
+
+<p>
+  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=flat-square&logo=git&logoColor=white&label=merged%20PRs&labelColor=000000&color=1a1a1a" alt="merged PRs" /></a>
+  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125&style=flat-square&logo=github&logoColor=white&label=total%20PRs&labelColor=000000&color=1a1a1a" alt="total PRs" /></a>
+  <a href="https://github.com/rokartur/vsrustium/stargazers"><img src="https://img.shields.io/github/stars/rokartur/vsrustium?style=flat-square&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="stars" /></a>
 </p>
 
 <br />
@@ -57,6 +57,7 @@
   <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-000000?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
