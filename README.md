@@ -44,9 +44,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged%20PRs&labelColor=000000&color=1a1a1a" alt="merged PRs" /></a>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125&style=for-the-badge&logo=github&logoColor=white&label=total%20PRs&labelColor=000000&color=1a1a1a" alt="total PRs" /></a>
-  <a href="https://github.com/rokartur/vsrustium/stargazers"><img src="https://img.shields.io/github/stars/rokartur/vsrustium?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="stars" /></a>
+  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged&labelColor=000000&color=1a1a1a" alt="merged PRs" width="14.36%" /></a>
+  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125&style=for-the-badge&logo=github&logoColor=white&label=PRs&labelColor=000000&color=1a1a1a" alt="total PRs" width="11.14%" /></a>
+  <a href="https://github.com/rokartur/vsrustium/stargazers"><img src="https://img.shields.io/github/stars/rokartur/vsrustium?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="stars" width="15.58%" /></a>
 </p>
 
 <br />
