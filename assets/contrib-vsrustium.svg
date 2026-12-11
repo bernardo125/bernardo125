@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" fill="none" role="img" aria-label="Open source contributor to vsrustium">
+<defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".10"/></pattern>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".35" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="150" rx="16" fill="#000"/>
+<rect x="520" width="480" height="150" fill="url(#d)"/><rect x="520" width="480" height="150" fill="url(#m)"/>
+<rect x=".5" y=".5" width="999" height="149" rx="16" stroke="#fff" stroke-opacity=".14"/>
+<circle cx="46" cy="40" r="3" fill="#fff"/>
+<text x="60" y="45" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#fff" fill-opacity=".5" letter-spacing="3">OPEN SOURCE CONTRIBUTOR</text>
+<text x="40" y="90" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="34" font-weight="700" fill="#fff">vsrustium</text>
+<text x="40" y="118" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#fff" fill-opacity=".6">Visual Studio Code, rebuilt in Rust.</text>
+<line x1="640" y1="100" x2="960" y2="100" stroke="#fff" stroke-opacity=".22"/>
+<path d="M690 100C720 100 720 52 750 52L850 52C880 52 880 100 910 100" stroke="#fff" stroke-opacity=".22"/>
+<g fill="#000" stroke="#fff"><circle cx="640" cy="100" r="4" stroke-opacity=".6"/><circle cx="690" cy="100" r="4"/><circle cx="750" cy="52" r="4"/><circle cx="800" cy="52" r="4"/><circle cx="850" cy="52" r="4"/><circle cx="910" cy="100" r="4"/><circle cx="960" cy="100" r="4" stroke-opacity=".6"/></g>
+<path d="M690 100C720 100 720 52 750 52L850 52C880 52 880 100 910 100" pathLength="1" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.08 3" opacity="0"><animate attributeName="stroke-dashoffset" values="0.08;0.08;-1.02;-1.02" keyTimes="0;.1;.6;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.1;.12;.58;.6;1" dur="8s" repeatCount="indefinite"/></path>
+<circle cx="910" cy="100" r="4" stroke="#fff" opacity="0"><animate attributeName="r" values="4;4;22;22" keyTimes="0;.6;.9;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;.7;0;0" keyTimes="0;.6;.62;.9;1" dur="8s" repeatCount="indefinite"/></circle>
+</svg>
