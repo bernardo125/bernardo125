@@ -40,7 +40,7 @@
 <h3>Open Source Contributions</h3>
 
 <p>
-  <a href="https://github.com/rokartur/vsrustium"><img src="assets/card-vsrustium.svg" width="49%" alt="vsrustium — open source contributor" /></a>
+  <a href="https://github.com/rokartur/vsrustium"><img src="assets/card-vsrustium-compact.svg" width="42%" alt="vsrustium — open source contributor" /></a>
 </p>
 
 <p>
