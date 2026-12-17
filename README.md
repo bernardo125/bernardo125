@@ -40,13 +40,13 @@
 <h3>Open Source Contributions</h3>
 
 <p>
-  <a href="https://github.com/rokartur/vsrustium"><img src="assets/card-vsrustium-compact.svg" width="42%" alt="vsrustium — open source contributor" /></a>
+  <a href="https://github.com/rokartur/rscode"><img src="assets/card-vsrustium-compact.svg" width="42%" alt="rscode — open source contributor" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged&labelColor=000000&color=1a1a1a" alt="merged PRs" width="14.36%" /></a>
-  <a href="https://github.com/rokartur/vsrustium/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/vsrustium?query=is%3Apr%20author%3Abernardo125&style=for-the-badge&logo=github&logoColor=white&label=PRs&labelColor=000000&color=1a1a1a" alt="total PRs" width="11.14%" /></a>
-  <a href="https://github.com/rokartur/vsrustium/stargazers"><img src="https://img.shields.io/github/stars/rokartur/vsrustium?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="stars" width="15.58%" /></a>
+  <a href="https://github.com/rokartur/rscode/pulls?q=is%3Apr+author%3Abernardo125+is%3Amerged"><img src="https://img.shields.io/github/issues-search/rokartur/rscode?query=is%3Apr%20author%3Abernardo125%20is%3Amerged&style=for-the-badge&logo=git&logoColor=white&label=merged&labelColor=000000&color=1a1a1a" alt="merged PRs" width="14.36%" /></a>
+  <a href="https://github.com/rokartur/rscode/pulls?q=is%3Apr+author%3Abernardo125"><img src="https://img.shields.io/github/issues-search/rokartur/rscode?query=is%3Apr%20author%3Abernardo125&style=for-the-badge&logo=github&logoColor=white&label=PRs&labelColor=000000&color=1a1a1a" alt="total PRs" width="11.14%" /></a>
+  <a href="https://github.com/rokartur/rscode/stargazers"><img src="https://img.shields.io/github/stars/rokartur/rscode?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=000000&color=1a1a1a" alt="stars" width="15.58%" /></a>
 </p>
 
 <br />
